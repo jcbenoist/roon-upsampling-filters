@@ -40,6 +40,12 @@ Pre-ringing is the time before the peak during which the envelope is above −10
 | `gauss_long` | −300 dB at 22.05 kHz | 20 → 22.05 kHz | 14 585 | 20.78 / 20.95 kHz | 3.87 ms |
 | `equilibre_kaiser` | Kaiser window, for comparison | 20 → 22.05 kHz | 3 551 | 20.71 / 20.88 kHz | 2.22 ms |
 
+Each zip has a plot with the same name (`filters/equilibre.png` for `equilibre.zip`, etc.) at
+705.6 kHz. It shows the filter alone and its cascade with Precise for 44.1 / 88.2 / 176.4 kHz
+sources: full response, transition, passband, impulse, step, and pre- and post-ringing in dB. Plot
+labels are in French: *FIR seul* = filter alone, *Bande passante* = passband, *RI* = impulse
+response, *échelon* = step.
+
 All filters are fully attenuated at the source Nyquist (22.05 / 24 kHz): at least 208 dB in
 cascade for CD and at least 150 dB for hi-res, the 300 dB of `gauss_long` being theoretical.
 Processing speed reported on the author's Roon server: about 10x with `equilibre`, and about 5x
@@ -74,6 +80,8 @@ family) and **384 kHz** (48k family). Load the `_352k` zip of your choice, for e
 - **The DAC does the rest.** Above 352.8 / 384 kHz, the DAC's own oversampling filter takes over
   the last step. It only acts above about 176 kHz, far from the audio band, where our filter has
   already removed all images of the source.
+
+The `_352k.png` plots show the filter alone, at 352.8 kHz.
 
 **Not verified.** The design is identical, but these files were not checked on the measurement
 bench, because Roon's SRC was only captured at 705.6 / 768 kHz. Precise measured as the same

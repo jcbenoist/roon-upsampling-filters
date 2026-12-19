@@ -23,9 +23,7 @@ stereo float64 WAV with a convolver `.cfg` file. Roon picks the file by the rate
 CD and hi-res sources therefore share the same filter, which is intended: Precise is flat up to
 about 0.45 × source rate.
 
-If your DAC or CPU cannot handle 705.6/768 kHz, use `fallback-352k/` with the SRC set to
-352.8 / 384 kHz. These were designed the same way but **not verified** on the bench: there is no
-SRC capture at those rates.
+For DACs limited to 384 kHz or slower servers, see the [352.8 / 384 kHz fallback](#fallback-3528--384-khz).
 
 ## Filters
 
@@ -46,6 +44,41 @@ All filters are fully attenuated at the source Nyquist (22.05 / 24 kHz): at leas
 cascade for CD and at least 150 dB for hi-res, the 300 dB of `gauss_long` being theoretical.
 Processing speed reported on the author's Roon server: about 10x with `equilibre`, and about 5x
 with `gauss_long` plus parametric EQ.
+
+## Fallback: 352.8 / 384 kHz
+
+`fallback-352k/` contains the same five filters designed for 352.8 kHz (44.1k family) and
+384 kHz (48k family), as `<name>_352800.wav` and `<name>_384000.wav`.
+
+**When to use it**
+- your DAC or endpoint accepts at most 352.8 / 384 kHz PCM;
+- Roon's processing speed is too low with the 705.6 / 768 kHz set (below about 1.5x).
+
+**Settings.** As above, except that the Sample Rate Conversion targets **352.8 kHz** (44.1k
+family) and **384 kHz** (48k family). Load the `_352k` zip of your choice, for example
+`equilibre_352k.zip`.
+
+**What changes**
+
+| Zip | Taps @352.8k | Taps @705.6k |
+|---|---|---|
+| `doux_352k` | 2 381 | 4 761 |
+| `equilibre_352k` | 3 543 | 7 083 |
+| `raide_352k` | 6 915 | 13 827 |
+| `gauss_long_352k` | 7 293 | 14 585 |
+| `equilibre_kaiser_352k` | 1 777 | 3 551 |
+
+- **Same filter.** Each filter has the same passband, transition, attenuation and duration in
+  milliseconds, so the same pre-ringing. It just has half the taps, and needs roughly half the
+  CPU.
+- **The DAC does the rest.** Above 352.8 / 384 kHz, the DAC's own oversampling filter takes over
+  the last step. It only acts above about 176 kHz, far from the audio band, where our filter has
+  already removed all images of the source.
+
+**Not verified.** The design is identical, but these files were not checked on the measurement
+bench, because Roon's SRC was only captured at 705.6 / 768 kHz. Precise measured as the same
+prototype scaled to the source rate at every ratio tested, so the cascade is expected to match the
+table above. It has not been measured.
 
 ## Notes and limitations
 

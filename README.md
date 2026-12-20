@@ -23,6 +23,9 @@ stereo float64 WAV with a convolver `.cfg` file. Roon picks the file by the rate
 CD and hi-res sources therefore share the same filter, which is intended: Precise is flat up to
 about 0.45 × source rate.
 
+The `_precise` suffix in each file name names the Roon SRC filter the convolution was designed
+for. Use these zips with **Precise, Linear Phase**.
+
 For DACs limited to 384 kHz or slower servers, see the [352.8 / 384 kHz fallback](#fallback-3528--384-khz).
 
 ## Filters
@@ -40,7 +43,7 @@ Pre-ringing is the time before the peak during which the envelope is above −10
 | `gauss_long` | −300 dB at 22.05 kHz | 20 → 22.05 kHz | 14 585 | 20.78 / 20.95 kHz | 3.87 ms |
 | `equilibre_kaiser` | Kaiser window, for comparison | 20 → 22.05 kHz | 3 551 | 20.71 / 20.88 kHz | 2.22 ms |
 
-Each zip has a plot with the same name (`filters/equilibre.png` for `equilibre.zip`, etc.) at
+Each zip has a plot with the same name (`filters/equilibre_precise.png` for `equilibre_precise.zip`, etc.) at
 705.6 kHz. It shows the filter alone and its cascade with Precise for 44.1 / 88.2 / 176.4 kHz
 sources: full response, transition, passband, impulse, step, and pre- and post-ringing in dB. Plot
 labels are in French: *FIR seul* = filter alone, *Bande passante* = passband, *RI* = impulse
@@ -62,7 +65,7 @@ with `gauss_long` plus parametric EQ.
 
 **Settings.** As above, except that the Sample Rate Conversion targets **352.8 kHz** (44.1k
 family) and **384 kHz** (48k family). Load the `_352k` zip of your choice, for example
-`equilibre_352k.zip`.
+`equilibre_precise_352k.zip`.
 
 **What changes**
 
@@ -81,7 +84,7 @@ family) and **384 kHz** (48k family). Load the `_352k` zip of your choice, for e
   the last step. It only acts above about 176 kHz, far from the audio band, where our filter has
   already removed all images of the source.
 
-The `_352k.png` plots show the filter alone, at 352.8 kHz.
+The `_precise_352k.png` plots show the filter alone, at 352.8 kHz.
 
 **Not verified.** The design is identical, but these files were not checked on the measurement
 bench, because Roon's SRC was only captured at 705.6 / 768 kHz. Precise measured as the same
@@ -97,8 +100,8 @@ table above. It has not been measured.
   follows the only public spec of poly-sinc-gauss-long ("flat to 20 kHz, −300 dB by 22.05 kHz",
   J. Laako on the Roon forum). Its exact shape is our own. HQPlayer's modulators and dithers have
   no equivalent here.
-- **Smooth SRC.** "Smooth, Linear Phase" also works with these filters, but it is already −2.6 dB
-  at 20 kHz for CD sources.
+- **Smooth SRC.** These zips were designed for Precise. "Smooth, Linear Phase" also works with
+  them, but it is already −2.6 dB at 20 kHz for CD sources, so the cascade differs from the table.
 
 ## License
 

@@ -20,8 +20,8 @@ the residual can be analysed segment by segment.
 
 ## Segments
 
-Segments are separated by 1 s of silence. A single impulse (0.5, i.e. −6 dBFS) at the start and
-another at the end serve as sync markers for alignment.
+Segments are separated by 1 s of silence. Two single impulses (0.5, i.e. −6 dBFS) serve as sync
+markers for alignment: one at the start, the other just before the last segment.
 
 | Time (s) | Segment | What it tests |
 |---|---|---|
@@ -37,12 +37,17 @@ another at the end serve as sync markers for alignment.
 | 41.8 – 44.2 | Tone bursts at 15, 19, 20 and 21 kHz, rectangular gating | Ringing near the cutoff |
 | 45.2 – 47.6 | 50 ms noise bursts with hard onsets | Broadband transients |
 | 48.6 – 50.6 | fs/4 sine at 45° phase, **0 dBTP** (samples at −3 dBFS) | Intersample peaks |
-| 51.6 – 53.6 | Same, **+2.9 dBTP** (samples at −0.1 dBFS) | Headroom: clips unless the chain has ≥ 3 dB headroom |
-| 54.6 – 62.6 | 1 kHz at −90 dBFS for 3 s, then a fade to −120 dBFS | Low-level linearity |
-| 63.6 – 64.1 | Sync impulse | Alignment, drift check |
+| 51.6 – 59.6 | 1 kHz at −90 dBFS for 3 s, then a fade to −120 dBFS | Low-level linearity |
+| 60.6 – 61.1 | Sync impulse | Alignment, drift check |
+| 62.1 – 64.1 | Same fs/4 sine, **+2.9 dBTP** (samples at −0.1 dBFS) | Headroom: clips unless the chain has ≥ 3 dB headroom |
 
 The +2.9 dBTP segment clips if the chain has no headroom. With the **−3.5 dB Headroom Management**
 recommended in the [main README](../README.md), it passes with about 0.6 dB of margin.
+
+It comes last, after the closing sync impulse, because some players react to it by lowering
+their gain for the rest of the track. HQPlayer Desktop, for example, dropped its output by 2.9 dB
+from the start of this segment until the end of the file. Placed last, it cannot affect the
+other segments.
 
 ## How to run a null test
 

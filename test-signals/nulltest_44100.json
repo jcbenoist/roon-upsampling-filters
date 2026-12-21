@@ -1,0 +1,110 @@
+{
+ "fs": 44100,
+ "segments": [
+  {
+   "name": "sync_debut",
+   "start_s": 1.0,
+   "end_s": 1.5,
+   "start": 44100,
+   "end": 66150
+  },
+  {
+   "name": "bruit_blanc",
+   "start_s": 2.5,
+   "end_s": 7.5,
+   "start": 110250,
+   "end": 330750
+  },
+  {
+   "name": "bruit_rose",
+   "start_s": 8.5,
+   "end_s": 13.5,
+   "start": 374850,
+   "end": 595350
+  },
+  {
+   "name": "sweep_10Hz_22kHz",
+   "start_s": 14.5,
+   "end_s": 24.5,
+   "start": 639450,
+   "end": 1080450
+  },
+  {
+   "name": "multiton",
+   "start_s": 25.5,
+   "end_s": 30.5,
+   "start": 1124550,
+   "end": 1345050
+  },
+  {
+   "name": "impulsions_pm",
+   "start_s": 31.5,
+   "end_s": 33.5,
+   "start": 1389150,
+   "end": 1477350
+  },
+  {
+   "name": "echelon",
+   "start_s": 34.5,
+   "end_s": 35.4,
+   "start": 1521450,
+   "end": 1561140
+  },
+  {
+   "name": "carre_100Hz",
+   "start_s": 36.4,
+   "end_s": 38.2,
+   "start": 1605240,
+   "end": 1684620
+  },
+  {
+   "name": "carre_1kHz",
+   "start_s": 39.2,
+   "end_s": 40.76,
+   "start": 1728720,
+   "end": 1797516
+  },
+  {
+   "name": "tone_bursts_15_21kHz",
+   "start_s": 41.76,
+   "end_s": 44.17732426303855,
+   "start": 1841616,
+   "end": 1948220
+  },
+  {
+   "name": "salves_bruit",
+   "start_s": 45.17732426303855,
+   "end_s": 47.57732426303855,
+   "start": 1992320,
+   "end": 2098160
+  },
+  {
+   "name": "intersample_0dBTP",
+   "start_s": 48.57732426303855,
+   "end_s": 50.57732426303855,
+   "start": 2142260,
+   "end": 2230460
+  },
+  {
+   "name": "intersample_+2.9dBTP",
+   "start_s": 51.57732426303855,
+   "end_s": 53.57732426303855,
+   "start": 2274560,
+   "end": 2362760
+  },
+  {
+   "name": "bas_niveau_1kHz",
+   "start_s": 54.57732426303855,
+   "end_s": 62.57732426303855,
+   "start": 2406860,
+   "end": 2759660
+  },
+  {
+   "name": "sync_fin",
+   "start_s": 63.57732426303855,
+   "end_s": 64.07732426303855,
+   "start": 2803760,
+   "end": 2825810
+  }
+ ]
+}

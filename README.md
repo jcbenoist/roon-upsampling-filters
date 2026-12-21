@@ -103,6 +103,11 @@ table above. It has not been measured.
 - **Smooth SRC.** These zips were designed for Precise. "Smooth, Linear Phase" also works with
   them, but it is already −2.6 dB at 20 kHz for CD sources, so the cascade differs from the table.
 
+## Test signal
+
+[`test-signals/`](test-signals/) has a 44.1 kHz null test file: noise, sweep, impulses, tone
+bursts and intersample peaks. Use it to compare this chain against another upsampler.
+
 ## License
 
 [CC BY 4.0](LICENSE): free to use, share and modify, with attribution.

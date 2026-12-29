@@ -123,34 +123,34 @@ From [FUPlayer](https://github.com/horseman777777-sketch/FUPlayer), with its def
 
 | Zip | Filter | Roon SRC | Headroom | Difference | Sheet |
 |---|---|---|---|---|---|
-| [`fup_kaiser-compact_precise`](copies/fuplayer/fup_kaiser-compact_precise.zip) | Kaiser compact, linear | Precise | −3.5 dB | −140 dB | [PDF](copies/fuplayer/fup_kaiser-compact_precise.pdf) |
-| [`fup_kaiser-compact-mp_precise`](copies/fuplayer/fup_kaiser-compact-mp_precise.zip) | Kaiser compact, minimum | Precise | −5.5 dB | −134 dB | [PDF](copies/fuplayer/fup_kaiser-compact-mp_precise.pdf) |
-| [`fup_kaiser-balanced_precise`](copies/fuplayer/fup_kaiser-balanced_precise.zip) | Kaiser balanced, linear | Precise | −3.5 dB | −127 dB | [PDF](copies/fuplayer/fup_kaiser-balanced_precise.pdf) |
+| [`fup_kaiser-compact_precise`](copies/fuplayer/fup_kaiser-compact_precise.zip) | Kaiser compact, linear | Precise | −3.5 dB | −130 dB | [PDF](copies/fuplayer/fup_kaiser-compact_precise.pdf) |
+| [`fup_kaiser-compact-mp_precise`](copies/fuplayer/fup_kaiser-compact-mp_precise.zip) | Kaiser compact, minimum | Precise | −5.5 dB | −130 dB | [PDF](copies/fuplayer/fup_kaiser-compact-mp_precise.pdf) |
+| [`fup_kaiser-balanced_precise`](copies/fuplayer/fup_kaiser-balanced_precise.zip) | Kaiser balanced, linear | Precise | −3.5 dB | −120 dB | [PDF](copies/fuplayer/fup_kaiser-balanced_precise.pdf) |
 | [`fup_kaiser-steep_smooth`](copies/fuplayer/fup_kaiser-steep_smooth.zip) | Kaiser steep, linear | Smooth | −3.5 dB | −204 dB | [PDF](copies/fuplayer/fup_kaiser-steep_smooth.pdf) |
 | [`fup_kaiser-steep-ip_smooth`](copies/fuplayer/fup_kaiser-steep-ip_smooth.zip) | Kaiser steep, intermediate | Smooth | −5.5 dB | −209 dB | [PDF](copies/fuplayer/fup_kaiser-steep-ip_smooth.pdf) |
-| [`fup_kaiser-steep-mp_smooth`](copies/fuplayer/fup_kaiser-steep-mp_smooth.zip) | Kaiser steep, minimum | Smooth | −6.0 dB | −183 dB | [PDF](copies/fuplayer/fup_kaiser-steep-mp_smooth.pdf) |
+| [`fup_kaiser-steep-mp_smooth`](copies/fuplayer/fup_kaiser-steep-mp_smooth.zip) | Kaiser steep, minimum | Smooth | −6.0 dB | −163 dB | [PDF](copies/fuplayer/fup_kaiser-steep-mp_smooth.pdf) |
 | [`fup_kaiser-very-steep_smooth`](copies/fuplayer/fup_kaiser-very-steep_smooth.zip) | Kaiser very steep | Smooth | −3.5 dB | −204 dB | [PDF](copies/fuplayer/fup_kaiser-very-steep_smooth.pdf) |
 | [`fup_kaiser-extreme_smooth`](copies/fuplayer/fup_kaiser-extreme_smooth.zip) | Kaiser extreme | Smooth | −3.5 dB | −174 dB | [PDF](copies/fuplayer/fup_kaiser-extreme_smooth.pdf) |
-| [`fup_gauss-compact_precise`](copies/fuplayer/fup_gauss-compact_precise.zip) | Gauss compact | Precise | −3.5 dB | −152 dB | [PDF](copies/fuplayer/fup_gauss-compact_precise.pdf) |
+| [`fup_gauss-compact_precise`](copies/fuplayer/fup_gauss-compact_precise.zip) | Gauss compact | Precise | −3.5 dB | −151 dB | [PDF](copies/fuplayer/fup_gauss-compact_precise.pdf) |
 | [`fup_gauss-balanced_precise`](copies/fuplayer/fup_gauss-balanced_precise.zip) | Gauss balanced, linear | Precise | −3.5 dB | −206 dB | [PDF](copies/fuplayer/fup_gauss-balanced_precise.pdf) |
-| [`fup_gauss-balanced-mp_precise`](copies/fuplayer/fup_gauss-balanced-mp_precise.zip) | Gauss balanced, minimum | Precise | −5.5 dB | −132 dB | [PDF](copies/fuplayer/fup_gauss-balanced-mp_precise.pdf) |
+| [`fup_gauss-balanced-mp_precise`](copies/fuplayer/fup_gauss-balanced-mp_precise.zip) | Gauss balanced, minimum | Precise | −5.5 dB | −135 dB | [PDF](copies/fuplayer/fup_gauss-balanced-mp_precise.pdf) |
 | [`fup_gauss-steep_precise`](copies/fuplayer/fup_gauss-steep_precise.zip) | Gauss steep, linear (default) | Precise | −3.5 dB | −208 dB | [PDF](copies/fuplayer/fup_gauss-steep_precise.pdf) |
 | [`fup_gauss-steep-ip_precise`](copies/fuplayer/fup_gauss-steep-ip_precise.zip) | Gauss steep, intermediate | Precise | −6.0 dB | −204 dB | [PDF](copies/fuplayer/fup_gauss-steep-ip_precise.pdf) |
-| [`fup_gauss-steep-mp_precise`](copies/fuplayer/fup_gauss-steep-mp_precise.zip) | Gauss steep, minimum | Precise | −5.0 dB | −141 dB | [PDF](copies/fuplayer/fup_gauss-steep-mp_precise.pdf) |
+| [`fup_gauss-steep-mp_precise`](copies/fuplayer/fup_gauss-steep-mp_precise.zip) | Gauss steep, minimum | Precise | −5.0 dB | −121 dB | [PDF](copies/fuplayer/fup_gauss-steep-mp_precise.pdf) |
 | [`fup_gauss-very-steep_smooth`](copies/fuplayer/fup_gauss-very-steep_smooth.zip) | Gauss very steep | Smooth | −3.5 dB | −194 dB | [PDF](copies/fuplayer/fup_gauss-very-steep_smooth.pdf) |
 | [`fup_gauss-apodizing_precise`](copies/fuplayer/fup_gauss-apodizing_precise.zip) | Gauss apodizing, linear | Precise | −3.5 dB | −205 dB | [PDF](copies/fuplayer/fup_gauss-apodizing_precise.pdf) |
-| [`fup_gauss-apodizing-mp_precise`](copies/fuplayer/fup_gauss-apodizing-mp_precise.zip) | Gauss apodizing, minimum | Precise | −5.0 dB | −170 dB | [PDF](copies/fuplayer/fup_gauss-apodizing-mp_precise.pdf) |
-| [`fup_gauss-early_precise`](copies/fuplayer/fup_gauss-early_precise.zip) | Gauss early hi-res, linear | Precise | −3.5 dB | −179 dB | [PDF](copies/fuplayer/fup_gauss-early_precise.pdf) |
-| [`fup_gauss-early-mp_precise`](copies/fuplayer/fup_gauss-early-mp_precise.zip) | Gauss early hi-res, minimum | Precise | −4.0 dB | −193 dB | [PDF](copies/fuplayer/fup_gauss-early-mp_precise.pdf) |
-| [`fup_nuttall-compact_precise`](copies/fuplayer/fup_nuttall-compact_precise.zip) | Nuttall compact, linear | Precise | −3.5 dB | −133 dB | [PDF](copies/fuplayer/fup_nuttall-compact_precise.pdf) |
-| [`fup_nuttall-compact-mp_precise`](copies/fuplayer/fup_nuttall-compact-mp_precise.zip) | Nuttall compact, minimum | Precise | −5.5 dB | −136 dB | [PDF](copies/fuplayer/fup_nuttall-compact-mp_precise.pdf) |
-| [`fup_nuttall-balanced_precise`](copies/fuplayer/fup_nuttall-balanced_precise.zip) | Nuttall balanced, linear | Precise | −3.5 dB | −137 dB | [PDF](copies/fuplayer/fup_nuttall-balanced_precise.pdf) |
+| [`fup_gauss-apodizing-mp_precise`](copies/fuplayer/fup_gauss-apodizing-mp_precise.zip) | Gauss apodizing, minimum | Precise | −5.0 dB | −150 dB | [PDF](copies/fuplayer/fup_gauss-apodizing-mp_precise.pdf) |
+| [`fup_gauss-early_precise`](copies/fuplayer/fup_gauss-early_precise.zip) | Gauss early hi-res, linear | Precise | −3.5 dB | −181 dB | [PDF](copies/fuplayer/fup_gauss-early_precise.pdf) |
+| [`fup_gauss-early-mp_precise`](copies/fuplayer/fup_gauss-early-mp_precise.zip) | Gauss early hi-res, minimum | Precise | −4.0 dB | −179 dB | [PDF](copies/fuplayer/fup_gauss-early-mp_precise.pdf) |
+| [`fup_nuttall-compact_precise`](copies/fuplayer/fup_nuttall-compact_precise.zip) | Nuttall compact, linear | Precise | −3.5 dB | −129 dB | [PDF](copies/fuplayer/fup_nuttall-compact_precise.pdf) |
+| [`fup_nuttall-compact-mp_precise`](copies/fuplayer/fup_nuttall-compact-mp_precise.zip) | Nuttall compact, minimum | Precise | −5.5 dB | −133 dB | [PDF](copies/fuplayer/fup_nuttall-compact-mp_precise.pdf) |
+| [`fup_nuttall-balanced_precise`](copies/fuplayer/fup_nuttall-balanced_precise.zip) | Nuttall balanced, linear | Precise | −3.5 dB | −128 dB | [PDF](copies/fuplayer/fup_nuttall-balanced_precise.pdf) |
 | [`fup_nuttall-balanced-mp_precise`](copies/fuplayer/fup_nuttall-balanced-mp_precise.zip) | Nuttall balanced, minimum | Precise | −5.5 dB | −134 dB | [PDF](copies/fuplayer/fup_nuttall-balanced-mp_precise.pdf) |
-| [`fup_nuttall-steep_smooth`](copies/fuplayer/fup_nuttall-steep_smooth.zip) | Nuttall steep, linear | Smooth | −3.5 dB | −140 dB | [PDF](copies/fuplayer/fup_nuttall-steep_smooth.pdf) |
-| [`fup_nuttall-steep-mp_smooth`](copies/fuplayer/fup_nuttall-steep-mp_smooth.zip) | Nuttall steep, minimum | Smooth | −5.5 dB | −142 dB | [PDF](copies/fuplayer/fup_nuttall-steep-mp_smooth.pdf) |
+| [`fup_nuttall-steep_smooth`](copies/fuplayer/fup_nuttall-steep_smooth.zip) | Nuttall steep, linear | Smooth | −3.5 dB | −139 dB | [PDF](copies/fuplayer/fup_nuttall-steep_smooth.pdf) |
+| [`fup_nuttall-steep-mp_smooth`](copies/fuplayer/fup_nuttall-steep-mp_smooth.zip) | Nuttall steep, minimum | Smooth | −5.5 dB | −139 dB | [PDF](copies/fuplayer/fup_nuttall-steep-mp_smooth.pdf) |
 | [`fup_blackman-nuttall-steep_smooth`](copies/fuplayer/fup_blackman-nuttall-steep_smooth.zip) | Blackman-Nuttall steep, linear | Smooth | −3.5 dB | −131 dB | [PDF](copies/fuplayer/fup_blackman-nuttall-steep_smooth.pdf) |
-| [`fup_blackman-nuttall-steep-mp_smooth`](copies/fuplayer/fup_blackman-nuttall-steep-mp_smooth.zip) | Blackman-Nuttall steep, minimum | Smooth | −5.5 dB | −134 dB | [PDF](copies/fuplayer/fup_blackman-nuttall-steep-mp_smooth.pdf) |
-| [`fup_halfband-compact_smooth`](copies/fuplayer/fup_halfband-compact_smooth.zip) | Half-band compact | Smooth | −3.5 dB | −148 dB | [PDF](copies/fuplayer/fup_halfband-compact_smooth.pdf) |
+| [`fup_blackman-nuttall-steep-mp_smooth`](copies/fuplayer/fup_blackman-nuttall-steep-mp_smooth.zip) | Blackman-Nuttall steep, minimum | Smooth | −5.5 dB | −131 dB | [PDF](copies/fuplayer/fup_blackman-nuttall-steep-mp_smooth.pdf) |
+| [`fup_halfband-compact_smooth`](copies/fuplayer/fup_halfband-compact_smooth.zip) | Half-band compact | Smooth | −3.5 dB | −133 dB | [PDF](copies/fuplayer/fup_halfband-compact_smooth.pdf) |
 | [`fup_halfband-steep_smooth`](copies/fuplayer/fup_halfband-steep_smooth.zip) | Half-band steep | Smooth | −3.5 dB | −184 dB | [PDF](copies/fuplayer/fup_halfband-steep_smooth.pdf) |
 
 ### Aura Engine

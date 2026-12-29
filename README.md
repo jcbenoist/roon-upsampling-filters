@@ -104,7 +104,7 @@ images included, is −120 dB or less relative to a pink-noise source, at the wo
 **These are predictions.** They are computed from the measured SRC and the convolution. Roon's actual
 output has not been captured for these copies.
 
-**Settings.** They differ from those above:
+**Settings.** They differ from those above. The [Roon setup guide](copies/Roon-setup-guide.pdf) (PDF) explains them step by step:
 
 | Setting | Value |
 |---|---|
@@ -114,6 +114,9 @@ output has not been captured for these copies.
 
 At 176.4 and 192 kHz, Roon reuses the convolution made for 88.2 and 96 kHz, so the index does not cover
 those two rates.
+
+If your DAC stops at 352.8 / 384 kHz, use the [fallback set](#fallback-3528--384-khz) instead: at those rates,
+these copies hold the filter for 88.2 / 96 kHz sources, not the one for CD.
 
 ### FUPlayer
 

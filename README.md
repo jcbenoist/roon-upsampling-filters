@@ -115,8 +115,7 @@ output has not been captured for these copies.
 At 176.4 and 192 kHz, Roon reuses the convolution made for 88.2 and 96 kHz, so the index does not cover
 those two rates.
 
-If your DAC stops at 352.8 / 384 kHz, use the [fallback set](#fallback-3528--384-khz) instead: at those rates,
-these copies hold the filter for 88.2 / 96 kHz sources, not the one for CD.
+If your DAC stops at 352.8 / 384 kHz, use the [`_352k` versions](#copies-for-dacs-limited-to-3528--384-khz) instead.
 
 ### FUPlayer
 
@@ -166,6 +165,61 @@ From the 5k filter pack of [Aura Engine](https://github.com/ToxaDev/aura-engine)
 
 `aura_5k-tfs` copies the intended TFS response. Aura itself plays a version truncated to 5000 taps, which
 differs from it by about −57 to −63 dB; the null test in its PDF shows that difference.
+
+### Copies for DACs limited to 352.8 / 384 kHz
+
+The same 32 filters, computed again for lower output rates, with the same 100 % criterion. Headroom and SRC filter
+are used as above, but the **Custom** conversion rates are different:
+
+| Source | Convert to |
+|---|---|
+| 44.1 / 48 kHz | **352.8 / 384 kHz** |
+| 88.2 / 96 kHz | **176.4 / 192 kHz** |
+| 176.4 / 192 kHz | no change |
+
+Do not send 88.2 or 96 kHz sources to 352.8 / 384 kHz with these zips: they would get the CD filter, which boosts by up to
+about 6 dB near 21 to 23 kHz to make up for Roon's SRC. Sources at 176.4 and 192 kHz are not covered by the index: they stay flat up to
+20 kHz, with a similar boost near 42 to 46 kHz.
+
+| Zip | Filter | Roon SRC | Headroom | Difference | Sheet |
+|---|---|---|---|---|---|
+| [`fup_kaiser-compact_precise_352k`](copies/fuplayer/352k/fup_kaiser-compact_precise_352k.zip) | Kaiser compact, linear | Precise | −3.5 dB | −129 dB | [PDF](copies/fuplayer/352k/fup_kaiser-compact_precise_352k.pdf) |
+| [`fup_kaiser-compact-mp_precise_352k`](copies/fuplayer/352k/fup_kaiser-compact-mp_precise_352k.zip) | Kaiser compact, minimum | Precise | −5.5 dB | −129 dB | [PDF](copies/fuplayer/352k/fup_kaiser-compact-mp_precise_352k.pdf) |
+| [`fup_kaiser-balanced_precise_352k`](copies/fuplayer/352k/fup_kaiser-balanced_precise_352k.zip) | Kaiser balanced, linear | Precise | −3.5 dB | −154 dB | [PDF](copies/fuplayer/352k/fup_kaiser-balanced_precise_352k.pdf) |
+| [`fup_kaiser-steep_smooth_352k`](copies/fuplayer/352k/fup_kaiser-steep_smooth_352k.zip) | Kaiser steep, linear | Smooth | −3.5 dB | −204 dB | [PDF](copies/fuplayer/352k/fup_kaiser-steep_smooth_352k.pdf) |
+| [`fup_kaiser-steep-ip_smooth_352k`](copies/fuplayer/352k/fup_kaiser-steep-ip_smooth_352k.zip) | Kaiser steep, intermediate | Smooth | −5.5 dB | −207 dB | [PDF](copies/fuplayer/352k/fup_kaiser-steep-ip_smooth_352k.pdf) |
+| [`fup_kaiser-steep-mp_smooth_352k`](copies/fuplayer/352k/fup_kaiser-steep-mp_smooth_352k.zip) | Kaiser steep, minimum | Smooth | −6.0 dB | −157 dB | [PDF](copies/fuplayer/352k/fup_kaiser-steep-mp_smooth_352k.pdf) |
+| [`fup_kaiser-very-steep_smooth_352k`](copies/fuplayer/352k/fup_kaiser-very-steep_smooth_352k.zip) | Kaiser very steep | Smooth | −3.5 dB | −201 dB | [PDF](copies/fuplayer/352k/fup_kaiser-very-steep_smooth_352k.pdf) |
+| [`fup_kaiser-extreme_smooth_352k`](copies/fuplayer/352k/fup_kaiser-extreme_smooth_352k.zip) | Kaiser extreme | Smooth | −3.5 dB | −193 dB | [PDF](copies/fuplayer/352k/fup_kaiser-extreme_smooth_352k.pdf) |
+| [`fup_gauss-compact_precise_352k`](copies/fuplayer/352k/fup_gauss-compact_precise_352k.zip) | Gauss compact | Precise | −3.5 dB | −151 dB | [PDF](copies/fuplayer/352k/fup_gauss-compact_precise_352k.pdf) |
+| [`fup_gauss-balanced_precise_352k`](copies/fuplayer/352k/fup_gauss-balanced_precise_352k.zip) | Gauss balanced, linear | Precise | −3.5 dB | −206 dB | [PDF](copies/fuplayer/352k/fup_gauss-balanced_precise_352k.pdf) |
+| [`fup_gauss-balanced-mp_precise_352k`](copies/fuplayer/352k/fup_gauss-balanced-mp_precise_352k.zip) | Gauss balanced, minimum | Precise | −5.5 dB | −127 dB | [PDF](copies/fuplayer/352k/fup_gauss-balanced-mp_precise_352k.pdf) |
+| [`fup_gauss-steep_precise_352k`](copies/fuplayer/352k/fup_gauss-steep_precise_352k.zip) | Gauss steep, linear (default) | Precise | −3.5 dB | −208 dB | [PDF](copies/fuplayer/352k/fup_gauss-steep_precise_352k.pdf) |
+| [`fup_gauss-steep-ip_precise_352k`](copies/fuplayer/352k/fup_gauss-steep-ip_precise_352k.zip) | Gauss steep, intermediate | Precise | −6.0 dB | −200 dB | [PDF](copies/fuplayer/352k/fup_gauss-steep-ip_precise_352k.pdf) |
+| [`fup_gauss-steep-mp_precise_352k`](copies/fuplayer/352k/fup_gauss-steep-mp_precise_352k.zip) | Gauss steep, minimum | Precise | −5.0 dB | −129 dB | [PDF](copies/fuplayer/352k/fup_gauss-steep-mp_precise_352k.pdf) |
+| [`fup_gauss-very-steep_smooth_352k`](copies/fuplayer/352k/fup_gauss-very-steep_smooth_352k.zip) | Gauss very steep | Smooth | −3.5 dB | −193 dB | [PDF](copies/fuplayer/352k/fup_gauss-very-steep_smooth_352k.pdf) |
+| [`fup_gauss-apodizing_precise_352k`](copies/fuplayer/352k/fup_gauss-apodizing_precise_352k.zip) | Gauss apodizing, linear | Precise | −3.5 dB | −203 dB | [PDF](copies/fuplayer/352k/fup_gauss-apodizing_precise_352k.pdf) |
+| [`fup_gauss-apodizing-mp_precise_352k`](copies/fuplayer/352k/fup_gauss-apodizing-mp_precise_352k.zip) | Gauss apodizing, minimum | Precise | −5.0 dB | −164 dB | [PDF](copies/fuplayer/352k/fup_gauss-apodizing-mp_precise_352k.pdf) |
+| [`fup_gauss-early_precise_352k`](copies/fuplayer/352k/fup_gauss-early_precise_352k.zip) | Gauss early hi-res, linear | Precise | −3.5 dB | −181 dB | [PDF](copies/fuplayer/352k/fup_gauss-early_precise_352k.pdf) |
+| [`fup_gauss-early-mp_precise_352k`](copies/fuplayer/352k/fup_gauss-early-mp_precise_352k.zip) | Gauss early hi-res, minimum | Precise | −4.0 dB | −179 dB | [PDF](copies/fuplayer/352k/fup_gauss-early-mp_precise_352k.pdf) |
+| [`fup_nuttall-compact_precise_352k`](copies/fuplayer/352k/fup_nuttall-compact_precise_352k.zip) | Nuttall compact, linear | Precise | −3.5 dB | −133 dB | [PDF](copies/fuplayer/352k/fup_nuttall-compact_precise_352k.pdf) |
+| [`fup_nuttall-compact-mp_precise_352k`](copies/fuplayer/352k/fup_nuttall-compact-mp_precise_352k.zip) | Nuttall compact, minimum | Precise | −5.5 dB | −132 dB | [PDF](copies/fuplayer/352k/fup_nuttall-compact-mp_precise_352k.pdf) |
+| [`fup_nuttall-balanced_precise_352k`](copies/fuplayer/352k/fup_nuttall-balanced_precise_352k.zip) | Nuttall balanced, linear | Precise | −3.5 dB | −136 dB | [PDF](copies/fuplayer/352k/fup_nuttall-balanced_precise_352k.pdf) |
+| [`fup_nuttall-balanced-mp_precise_352k`](copies/fuplayer/352k/fup_nuttall-balanced-mp_precise_352k.zip) | Nuttall balanced, minimum | Precise | −5.5 dB | −132 dB | [PDF](copies/fuplayer/352k/fup_nuttall-balanced-mp_precise_352k.pdf) |
+| [`fup_nuttall-steep_smooth_352k`](copies/fuplayer/352k/fup_nuttall-steep_smooth_352k.zip) | Nuttall steep, linear | Smooth | −3.5 dB | −139 dB | [PDF](copies/fuplayer/352k/fup_nuttall-steep_smooth_352k.pdf) |
+| [`fup_nuttall-steep-mp_smooth_352k`](copies/fuplayer/352k/fup_nuttall-steep-mp_smooth_352k.zip) | Nuttall steep, minimum | Smooth | −5.5 dB | −141 dB | [PDF](copies/fuplayer/352k/fup_nuttall-steep-mp_smooth_352k.pdf) |
+| [`fup_blackman-nuttall-steep_smooth_352k`](copies/fuplayer/352k/fup_blackman-nuttall-steep_smooth_352k.zip) | Blackman-Nuttall steep, linear | Smooth | −3.5 dB | −129 dB | [PDF](copies/fuplayer/352k/fup_blackman-nuttall-steep_smooth_352k.pdf) |
+| [`fup_blackman-nuttall-steep-mp_smooth_352k`](copies/fuplayer/352k/fup_blackman-nuttall-steep-mp_smooth_352k.zip) | Blackman-Nuttall steep, minimum | Smooth | −5.5 dB | −129 dB | [PDF](copies/fuplayer/352k/fup_blackman-nuttall-steep-mp_smooth_352k.pdf) |
+| [`fup_halfband-compact_smooth_352k`](copies/fuplayer/352k/fup_halfband-compact_smooth_352k.zip) | Half-band compact | Smooth | −3.5 dB | −134 dB | [PDF](copies/fuplayer/352k/fup_halfband-compact_smooth_352k.pdf) |
+| [`fup_halfband-steep_smooth_352k`](copies/fuplayer/352k/fup_halfband-steep_smooth_352k.zip) | Half-band steep | Smooth | −3.5 dB | −184 dB | [PDF](copies/fuplayer/352k/fup_halfband-steep_smooth_352k.pdf) |
+
+Aura Engine (**noncommercial use only**):
+
+| Zip | Filter | Roon SRC | Headroom | Difference | Sheet |
+|---|---|---|---|---|---|
+| [`aura_5k-linear_smooth_352k`](copies/aura/352k/aura_5k-linear_smooth_352k.zip) | Aura 5k · linear phase | Smooth | −3.5 dB | −208 dB | [PDF](copies/aura/352k/aura_5k-linear_smooth_352k.pdf) |
+| [`aura_5k-minimum_smooth_352k`](copies/aura/352k/aura_5k-minimum_smooth_352k.zip) | Aura 5k · minimum phase | Smooth | −5.5 dB | −203 dB | [PDF](copies/aura/352k/aura_5k-minimum_smooth_352k.pdf) |
+| [`aura_5k-tfs_smooth_352k`](copies/aura/352k/aura_5k-tfs_smooth_352k.zip) | Aura 5k · TFS Phase (Aura's default setting) | Smooth | −5.5 dB | −164 dB | [PDF](copies/aura/352k/aura_5k-tfs_smooth_352k.pdf) |
 
 ## Notes and limitations
 
